@@ -19,7 +19,10 @@ __pycache__/
 Thumbs.db
 
 # Generated ML outputs
-outputs/
+outputs/*
+!outputs/splits/
+outputs/splits/*
+!outputs/splits/split_assignments.csv
 
 # Saved machine learning models
 *.joblib
